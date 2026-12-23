@@ -1,0 +1,8 @@
+{
+  "id": 41,
+  "title": "margin: 24px",
+  "category": "Spacing",
+  "code": "margin: 24px;",
+  "description": "Apply 24px to the margin property and inspect the live result below.",
+  "task": "Practice: compare this example with another margin value. Predict the difference before opening it."
+}
