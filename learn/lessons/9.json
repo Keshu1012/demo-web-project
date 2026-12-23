@@ -1,0 +1,8 @@
+{
+  "id": 9,
+  "title": "flex-direction: column",
+  "category": "Flexbox",
+  "code": "display:flex;flex-direction: column;",
+  "description": "Apply column to the flex-direction property and inspect the live result below.",
+  "task": "Practice: compare this example with another flex-direction value. Predict the difference before opening it."
+}
