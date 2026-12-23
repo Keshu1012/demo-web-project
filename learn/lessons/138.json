@@ -1,0 +1,8 @@
+{
+  "id": 138,
+  "title": "min-height: 140px",
+  "category": "Sizing",
+  "code": "min-height: 140px;",
+  "description": "Apply 140px to the min-height property and inspect the live result below.",
+  "task": "Practice: compare this example with another min-height value. Predict the difference before opening it."
+}
