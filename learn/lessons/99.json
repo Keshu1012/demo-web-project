@@ -1,0 +1,8 @@
+{
+  "id": 99,
+  "title": "text-align: right",
+  "category": "Typography",
+  "code": "text-align: right;",
+  "description": "Apply right to the text-align property and inspect the live result below.",
+  "task": "Practice: compare this example with another text-align value. Predict the difference before opening it."
+}
