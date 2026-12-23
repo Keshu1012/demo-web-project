@@ -1,0 +1,8 @@
+{
+  "id": 126,
+  "title": "transform: skewX(8deg)",
+  "category": "Effects",
+  "code": "transform: skewX(8deg);",
+  "description": "Apply skewX(8deg) to the transform property and inspect the live result below.",
+  "task": "Practice: compare this example with another transform value. Predict the difference before opening it."
+}
