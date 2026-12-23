@@ -1,0 +1,8 @@
+{
+  "id": 55,
+  "title": "border-width: 0",
+  "category": "Borders",
+  "code": "border:4px solid #244c40;border-width: 0;",
+  "description": "Apply 0 to the border-width property and inspect the live result below.",
+  "task": "Practice: compare this example with another border-width value. Predict the difference before opening it."
+}
