@@ -1,0 +1,8 @@
+{
+  "id": 52,
+  "title": "border-style: double",
+  "category": "Borders",
+  "code": "border:4px solid #244c40;border-style: double;",
+  "description": "Apply double to the border-style property and inspect the live result below.",
+  "task": "Practice: compare this example with another border-style value. Predict the difference before opening it."
+}
