@@ -1,0 +1,8 @@
+{
+  "id": 43,
+  "title": "border-radius: 0",
+  "category": "Borders",
+  "code": "border-radius: 0;",
+  "description": "Apply 0 to the border-radius property and inspect the live result below.",
+  "task": "Practice: compare this example with another border-radius value. Predict the difference before opening it."
+}
