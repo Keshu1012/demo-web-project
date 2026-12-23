@@ -1,0 +1,8 @@
+{
+  "id": 48,
+  "title": "border-radius: 50%",
+  "category": "Borders",
+  "code": "border-radius: 50%;",
+  "description": "Apply 50% to the border-radius property and inspect the live result below.",
+  "task": "Practice: compare this example with another border-radius value. Predict the difference before opening it."
+}
