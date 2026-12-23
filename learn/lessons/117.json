@@ -1,0 +1,8 @@
+{
+  "id": 117,
+  "title": "box-shadow: 4px 4px 0 #192e29",
+  "category": "Effects",
+  "code": "box-shadow: 4px 4px 0 #192e29;",
+  "description": "Apply 4px 4px 0 #192e29 to the box-shadow property and inspect the live result below.",
+  "task": "Practice: compare this example with another box-shadow value. Predict the difference before opening it."
+}
