@@ -1,0 +1,8 @@
+{
+  "id": 98,
+  "title": "text-align: center",
+  "category": "Typography",
+  "code": "text-align: center;",
+  "description": "Apply center to the text-align property and inspect the live result below.",
+  "task": "Practice: compare this example with another text-align value. Predict the difference before opening it."
+}
