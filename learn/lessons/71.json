@@ -1,0 +1,8 @@
+{
+  "id": 71,
+  "title": "color: #632f80",
+  "category": "Color",
+  "code": "--lesson-color:#632f80;color: #632f80;",
+  "description": "Apply #632f80 to the color property and inspect the live result below.",
+  "task": "Practice: compare this example with another color value. Predict the difference before opening it."
+}
