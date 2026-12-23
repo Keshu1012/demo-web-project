@@ -1,0 +1,8 @@
+{
+  "id": 19,
+  "title": "align-items: stretch",
+  "category": "Flexbox",
+  "code": "display:flex;align-items: stretch;",
+  "description": "Apply stretch to the align-items property and inspect the live result below.",
+  "task": "Practice: compare this example with another align-items value. Predict the difference before opening it."
+}
