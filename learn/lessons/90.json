@@ -1,0 +1,8 @@
+{
+  "id": 90,
+  "title": "letter-spacing: 6px",
+  "category": "Typography",
+  "code": "letter-spacing: 6px;",
+  "description": "Apply 6px to the letter-spacing property and inspect the live result below.",
+  "task": "Practice: compare this example with another letter-spacing value. Predict the difference before opening it."
+}
