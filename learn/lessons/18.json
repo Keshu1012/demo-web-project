@@ -1,0 +1,8 @@
+{
+  "id": 18,
+  "title": "justify-content: space-evenly",
+  "category": "Flexbox",
+  "code": "display:flex;justify-content: space-evenly;",
+  "description": "Apply space-evenly to the justify-content property and inspect the live result below.",
+  "task": "Practice: compare this example with another justify-content value. Predict the difference before opening it."
+}
