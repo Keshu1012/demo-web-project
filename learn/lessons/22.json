@@ -1,0 +1,8 @@
+{
+  "id": 22,
+  "title": "align-items: flex-end",
+  "category": "Flexbox",
+  "code": "display:flex;align-items: flex-end;",
+  "description": "Apply flex-end to the align-items property and inspect the live result below.",
+  "task": "Practice: compare this example with another align-items value. Predict the difference before opening it."
+}
