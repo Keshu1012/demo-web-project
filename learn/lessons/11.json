@@ -1,0 +1,8 @@
+{
+  "id": 11,
+  "title": "flex-direction: initial",
+  "category": "Flexbox",
+  "code": "display:flex;flex-direction: initial;",
+  "description": "Apply initial to the flex-direction property and inspect the live result below.",
+  "task": "Practice: compare this example with another flex-direction value. Predict the difference before opening it."
+}
