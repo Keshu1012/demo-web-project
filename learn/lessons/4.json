@@ -1,0 +1,8 @@
+{
+  "id": 4,
+  "title": "display: grid",
+  "category": "Layout",
+  "code": "display: grid;",
+  "description": "Apply grid to the display property and inspect the live result below.",
+  "task": "Practice: compare this example with another display value. Predict the difference before opening it."
+}
