@@ -1,0 +1,8 @@
+{
+  "id": 132,
+  "title": "width: 100%",
+  "category": "Sizing",
+  "code": "width: 100%;",
+  "description": "Apply 100% to the width property and inspect the live result below.",
+  "task": "Practice: compare this example with another width value. Predict the difference before opening it."
+}
