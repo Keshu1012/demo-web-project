@@ -1,0 +1,8 @@
+{
+  "id": 102,
+  "title": "text-align: end",
+  "category": "Typography",
+  "code": "text-align: end;",
+  "description": "Apply end to the text-align property and inspect the live result below.",
+  "task": "Practice: compare this example with another text-align value. Predict the difference before opening it."
+}
