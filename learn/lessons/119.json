@@ -1,0 +1,8 @@
+{
+  "id": 119,
+  "title": "box-shadow: inset 0 0 8px #192e29",
+  "category": "Effects",
+  "code": "box-shadow: inset 0 0 8px #192e29;",
+  "description": "Apply inset 0 0 8px #192e29 to the box-shadow property and inspect the live result below.",
+  "task": "Practice: compare this example with another box-shadow value. Predict the difference before opening it."
+}
