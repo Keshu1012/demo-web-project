@@ -1,0 +1,8 @@
+{
+  "id": 13,
+  "title": "justify-content: flex-start",
+  "category": "Flexbox",
+  "code": "display:flex;justify-content: flex-start;",
+  "description": "Apply flex-start to the justify-content property and inspect the live result below.",
+  "task": "Practice: compare this example with another justify-content value. Predict the difference before opening it."
+}
