@@ -1,0 +1,8 @@
+{
+  "id": 81,
+  "title": "font-weight: 400",
+  "category": "Typography",
+  "code": "font-weight: 400;",
+  "description": "Apply 400 to the font-weight property and inspect the live result below.",
+  "task": "Practice: compare this example with another font-weight value. Predict the difference before opening it."
+}
