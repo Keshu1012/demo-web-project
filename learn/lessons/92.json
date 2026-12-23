@@ -1,0 +1,8 @@
+{
+  "id": 92,
+  "title": "line-height: 1.2",
+  "category": "Typography",
+  "code": "line-height: 1.2;",
+  "description": "Apply 1.2 to the line-height property and inspect the live result below.",
+  "task": "Practice: compare this example with another line-height value. Predict the difference before opening it."
+}
