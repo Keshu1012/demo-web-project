@@ -1,0 +1,8 @@
+{
+  "id": 3,
+  "title": "display: flex",
+  "category": "Layout",
+  "code": "display: flex;",
+  "description": "Apply flex to the display property and inspect the live result below.",
+  "task": "Practice: compare this example with another display value. Predict the difference before opening it."
+}
