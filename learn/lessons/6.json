@@ -1,0 +1,8 @@
+{
+  "id": 6,
+  "title": "display: flow-root",
+  "category": "Layout",
+  "code": "display: flow-root;",
+  "description": "Apply flow-root to the display property and inspect the live result below.",
+  "task": "Practice: compare this example with another display value. Predict the difference before opening it."
+}
