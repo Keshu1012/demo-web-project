@@ -1,0 +1,8 @@
+{
+  "id": 10,
+  "title": "flex-direction: column-reverse",
+  "category": "Flexbox",
+  "code": "display:flex;flex-direction: column-reverse;",
+  "description": "Apply column-reverse to the flex-direction property and inspect the live result below.",
+  "task": "Practice: compare this example with another flex-direction value. Predict the difference before opening it."
+}
