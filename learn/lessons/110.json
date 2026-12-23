@@ -1,0 +1,8 @@
+{
+  "id": 110,
+  "title": "opacity: 0.35",
+  "category": "Effects",
+  "code": "opacity: 0.35;",
+  "description": "Apply 0.35 to the opacity property and inspect the live result below.",
+  "task": "Practice: compare this example with another opacity value. Predict the difference before opening it."
+}
