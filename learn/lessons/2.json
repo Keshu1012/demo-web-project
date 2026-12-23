@@ -1,0 +1,8 @@
+{
+  "id": 2,
+  "title": "display: inline-block",
+  "category": "Layout",
+  "code": "display: inline-block;",
+  "description": "Apply inline-block to the display property and inspect the live result below.",
+  "task": "Practice: compare this example with another display value. Predict the difference before opening it."
+}
