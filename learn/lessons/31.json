@@ -1,0 +1,8 @@
+{
+  "id": 31,
+  "title": "padding: 0",
+  "category": "Spacing",
+  "code": "padding: 0;",
+  "description": "Apply 0 to the padding property and inspect the live result below.",
+  "task": "Practice: compare this example with another padding value. Predict the difference before opening it."
+}
