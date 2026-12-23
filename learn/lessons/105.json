@@ -1,0 +1,8 @@
+{
+  "id": 105,
+  "title": "text-transform: lowercase",
+  "category": "Typography",
+  "code": "text-transform: lowercase;",
+  "description": "Apply lowercase to the text-transform property and inspect the live result below.",
+  "task": "Practice: compare this example with another text-transform value. Predict the difference before opening it."
+}
