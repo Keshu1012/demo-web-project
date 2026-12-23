@@ -1,0 +1,8 @@
+{
+  "id": 8,
+  "title": "flex-direction: row-reverse",
+  "category": "Flexbox",
+  "code": "display:flex;flex-direction: row-reverse;",
+  "description": "Apply row-reverse to the flex-direction property and inspect the live result below.",
+  "task": "Practice: compare this example with another flex-direction value. Predict the difference before opening it."
+}
