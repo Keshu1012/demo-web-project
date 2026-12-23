@@ -1,0 +1,8 @@
+{
+  "id": 26,
+  "title": "gap: 4px",
+  "category": "Spacing",
+  "code": "display:flex;gap: 4px;",
+  "description": "Apply 4px to the gap property and inspect the live result below.",
+  "task": "Practice: compare this example with another gap value. Predict the difference before opening it."
+}
