@@ -1,0 +1,8 @@
+{
+  "id": 32,
+  "title": "padding: 4px",
+  "category": "Spacing",
+  "code": "padding: 4px;",
+  "description": "Apply 4px to the padding property and inspect the live result below.",
+  "task": "Practice: compare this example with another padding value. Predict the difference before opening it."
+}
