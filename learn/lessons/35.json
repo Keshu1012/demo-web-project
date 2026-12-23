@@ -1,0 +1,8 @@
+{
+  "id": 35,
+  "title": "padding: 24px",
+  "category": "Spacing",
+  "code": "padding: 24px;",
+  "description": "Apply 24px to the padding property and inspect the live result below.",
+  "task": "Practice: compare this example with another padding value. Predict the difference before opening it."
+}
