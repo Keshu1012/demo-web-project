@@ -1,0 +1,8 @@
+{
+  "id": 101,
+  "title": "text-align: start",
+  "category": "Typography",
+  "code": "text-align: start;",
+  "description": "Apply start to the text-align property and inspect the live result below.",
+  "task": "Practice: compare this example with another text-align value. Predict the difference before opening it."
+}
