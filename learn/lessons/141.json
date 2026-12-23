@@ -1,0 +1,8 @@
+{
+  "id": 141,
+  "title": "outline-style: dashed",
+  "category": "Borders",
+  "code": "outline-style: dashed;",
+  "description": "Apply dashed to the outline-style property and inspect the live result below.",
+  "task": "Practice: compare this example with another outline-style value. Predict the difference before opening it."
+}
