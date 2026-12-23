@@ -1,0 +1,8 @@
+{
+  "id": 73,
+  "title": "font-size: 12px",
+  "category": "Typography",
+  "code": "font-size: 12px;",
+  "description": "Apply 12px to the font-size property and inspect the live result below.",
+  "task": "Practice: compare this example with another font-size value. Predict the difference before opening it."
+}
