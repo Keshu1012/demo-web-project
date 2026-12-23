@@ -1,0 +1,8 @@
+{
+  "id": 53,
+  "title": "border-style: groove",
+  "category": "Borders",
+  "code": "border:4px solid #244c40;border-style: groove;",
+  "description": "Apply groove to the border-style property and inspect the live result below.",
+  "task": "Practice: compare this example with another border-style value. Predict the difference before opening it."
+}
