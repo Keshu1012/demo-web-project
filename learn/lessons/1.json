@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "title": "display: block",
+  "category": "Layout",
+  "code": "display: block;",
+  "description": "Apply block to the display property and inspect the live result below.",
+  "task": "Practice: compare this example with another display value. Predict the difference before opening it."
+}
