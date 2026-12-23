@@ -1,0 +1,8 @@
+{
+  "id": 25,
+  "title": "gap: 0",
+  "category": "Spacing",
+  "code": "display:flex;gap: 0;",
+  "description": "Apply 0 to the gap property and inspect the live result below.",
+  "task": "Practice: compare this example with another gap value. Predict the difference before opening it."
+}
