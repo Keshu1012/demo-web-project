@@ -1,0 +1,8 @@
+{
+  "id": 114,
+  "title": "opacity: 1",
+  "category": "Effects",
+  "code": "opacity: 1;",
+  "description": "Apply 1 to the opacity property and inspect the live result below.",
+  "task": "Practice: compare this example with another opacity value. Predict the difference before opening it."
+}
