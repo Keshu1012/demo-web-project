@@ -1,0 +1,8 @@
+{
+  "id": 56,
+  "title": "border-width: 1px",
+  "category": "Borders",
+  "code": "border:4px solid #244c40;border-width: 1px;",
+  "description": "Apply 1px to the border-width property and inspect the live result below.",
+  "task": "Practice: compare this example with another border-width value. Predict the difference before opening it."
+}
