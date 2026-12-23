@@ -1,0 +1,8 @@
+{
+  "id": 125,
+  "title": "transform: translateX(12px)",
+  "category": "Effects",
+  "code": "transform: translateX(12px);",
+  "description": "Apply translateX(12px) to the transform property and inspect the live result below.",
+  "task": "Practice: compare this example with another transform value. Predict the difference before opening it."
+}
