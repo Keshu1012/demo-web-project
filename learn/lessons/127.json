@@ -1,0 +1,8 @@
+{
+  "id": 127,
+  "title": "width: auto",
+  "category": "Sizing",
+  "code": "width: auto;",
+  "description": "Apply auto to the width property and inspect the live result below.",
+  "task": "Practice: compare this example with another width value. Predict the difference before opening it."
+}
