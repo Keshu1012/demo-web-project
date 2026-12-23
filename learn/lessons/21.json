@@ -1,0 +1,8 @@
+{
+  "id": 21,
+  "title": "align-items: flex-start",
+  "category": "Flexbox",
+  "code": "display:flex;align-items: flex-start;",
+  "description": "Apply flex-start to the align-items property and inspect the live result below.",
+  "task": "Practice: compare this example with another align-items value. Predict the difference before opening it."
+}
