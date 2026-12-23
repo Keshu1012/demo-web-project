@@ -1,0 +1,8 @@
+{
+  "id": 144,
+  "title": "outline-style: ridge",
+  "category": "Borders",
+  "code": "outline-style: ridge;",
+  "description": "Apply ridge to the outline-style property and inspect the live result below.",
+  "task": "Practice: compare this example with another outline-style value. Predict the difference before opening it."
+}
