@@ -1,0 +1,8 @@
+{
+  "id": 46,
+  "title": "border-radius: 16px",
+  "category": "Borders",
+  "code": "border-radius: 16px;",
+  "description": "Apply 16px to the border-radius property and inspect the live result below.",
+  "task": "Practice: compare this example with another border-radius value. Predict the difference before opening it."
+}
