@@ -1,0 +1,8 @@
+{
+  "id": 130,
+  "title": "width: 75%",
+  "category": "Sizing",
+  "code": "width: 75%;",
+  "description": "Apply 75% to the width property and inspect the live result below.",
+  "task": "Practice: compare this example with another width value. Predict the difference before opening it."
+}
