@@ -1,0 +1,8 @@
+{
+  "id": 107,
+  "title": "text-transform: initial",
+  "category": "Typography",
+  "code": "text-transform: initial;",
+  "description": "Apply initial to the text-transform property and inspect the live result below.",
+  "task": "Practice: compare this example with another text-transform value. Predict the difference before opening it."
+}
